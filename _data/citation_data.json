@@ -7,10 +7,10 @@
       "Le Qiao",
       "D. Dormann",
       "T. Speck",
-      "Friederike Schmid",
+      "F. Schmid",
       "L. Stelzl"
     ],
-    "publication_date": "2026-10-30",
+    "publication_date": "2026-11-12",
     "citation_count": 0,
     "journal": "bioRxiv",
     "is_preprint": true
@@ -25,8 +25,8 @@
       "Xin-Xiang Chen",
       "Lucia Baltz",
       "Mahesh C. Yadav",
-      "Jana Höppner",
-      "Friederike Schmid",
+      "Jana Sophie Höppner",
+      "F. Schmid",
       "D. Dormann",
       "L. Stelzl"
     ],
@@ -36,18 +36,38 @@
     "is_preprint": true
   },
   {
+    "doi": "https://doi.org/10.1016/j.molcel.2026.10.002",
+    "title": "HP1 can act independently of H3K9 methylation to promote heterochromatin focus formation, gene repression, and organogenesis.",
+    "authors": [
+      "Colin E. Delaney",
+      "Lisa Fol",
+      "S. Gruenewald",
+      "J. E. You",
+      "E. Ferrario",
+      "Martin M. Moeckel",
+      "L. Stelzl",
+      "Susan M. Gasser",
+      "Jan Padeken",
+      "Susan E. Mango"
+    ],
+    "publication_date": "2026-10-01",
+    "citation_count": 0,
+    "journal": "Molecular cell",
+    "is_preprint": false
+  },
+  {
     "doi": "https://doi.org/10.64898/2026.04.06.716630",
     "title": "Phase separation behavior of TDP-43 governs its protein interactome and regulation of alternative splicing",
     "authors": [
       "Yelyzaveta Zadorozhna",
-      "Federico Uliana",
+      "F. Uliana",
       "Emanuele Zippo",
       "Anke Busch",
       "Niklas Kretschmer",
       "Simone Mosna",
       "Y. Suk",
       "Jia-Xuan Chen",
-      "Martina Hallegger",
+      "M. Hallegger",
       "Carla Schmidt",
       "L. Stelzl",
       "D. Dormann"
@@ -63,7 +83,7 @@
     "authors": [
       "Maximilian Gehri",
       "L. Stelzl",
-      "Heinz Koeppl"
+      "H. Koeppl"
     ],
     "publication_date": "2026-07-07",
     "citation_count": 0,
@@ -90,7 +110,7 @@
     "title": "A Phosphorylation‐Induced Micellization Switch in the Low‐Complexity Domain of TDP‐43",
     "authors": [
       "Rodrigo F. Dillenburg",
-      "Anastasia Lopatina",
+      "A. Lopatina",
       "Hao Ruan",
       "T. Scheidt",
       "Simone Mosna",
@@ -101,16 +121,36 @@
       "Carla Schmidt",
       "M. Möckel",
       "S. Morsbach",
-      "Friederike Schmid",
+      "F. Schmid",
       "D. Dormann",
       "L. Stelzl",
       "Martin Girard",
-      "E. A. Lemke"
+      "E. Lemke"
     ],
     "publication_date": "2026-06-26",
     "citation_count": 1,
     "journal": "Advanced Science",
     "is_preprint": false
+  },
+  {
+    "doi": "https://doi.org/10.1101/2024.09.29.615660",
+    "title": "HPL-2/HP1 and MET-2/SETDB1 bind distinct co-factors that promote heterochromatic foci, gene repression and organogenesis independently of H3K9 methylation",
+    "authors": [
+      "Colin E. Delaney",
+      "Lisa Fol",
+      "J. E. You",
+      "S. Gruenewald",
+      "E. Ferrario",
+      "Susan M. Gasser",
+      "Martin M. Moeckel",
+      "L. Stelzl",
+      "Jan Padeken",
+      "Susan E. Mango"
+    ],
+    "publication_date": "2026-06-24",
+    "citation_count": 2,
+    "journal": "bioRxiv",
+    "is_preprint": true
   },
   {
     "doi": "https://doi.org/10.64898/2026.06.06.730435",
@@ -120,7 +160,7 @@
       "Emre Pekbilir",
       "Benjamin M. R. Bourgeois",
       "Xiao-Fei Ping",
-      "C. Rickert",
+      "Christoph Rickert",
       "Nele S. Kuhr",
       "Nora Knabe",
       "Simone Mosna",
@@ -143,9 +183,9 @@
       "Antonia Preuß",
       "Erin L. Sternburg",
       "L. Stelzl",
-      "J. J. Michels",
+      "J. Michels",
       "D. Dormann",
-      "Andreas Walther"
+      "A. Walther"
     ],
     "publication_date": "2026-05-08",
     "citation_count": 2,
@@ -159,7 +199,7 @@
       "Le Qiao",
       "Peter Gispert",
       "L. Stelzl",
-      "Friederike Schmid"
+      "F. Schmid"
     ],
     "publication_date": "2026-04-09",
     "citation_count": 3,
@@ -204,11 +244,67 @@
     "is_preprint": true
   },
   {
+    "doi": "https://doi.org/10.1016/j.cell.2025.08.006",
+    "title": "A split-site E3 ligase mechanism enables ZNFX1 to ubiquitinate and cluster single-stranded RNA into ubiquitin-coated nucleoprotein particles.",
+    "authors": [
+      "D. B. Grabarczyk",
+      "E. Aird",
+      "Vanessa Reznikow",
+      "Paul Kirchgatterer",
+      "Julian F. Ehrmann",
+      "R. Kurzbauer",
+      "L. Bell",
+      "M. Kellner",
+      "Ritika Aggarwal",
+      "A. Schleiffer",
+      "V. Faas",
+      "L. Deszcz",
+      "A. Meinhart",
+      "Gijs A. Versteeg",
+      "J. Penninger",
+      "L. Stelzl",
+      "Moritz M. Gaidt",
+      "I. Tessmer",
+      "J. Corn",
+      "T. Clausen"
+    ],
+    "publication_date": "2025-08-01",
+    "citation_count": 17,
+    "journal": "Cell",
+    "is_preprint": false
+  },
+  {
+    "doi": "https://doi.org/10.1101/2025.07.15.664932",
+    "title": "Bidirectional control of a metabolic transition by the GID ubiquitin ligase",
+    "authors": [
+      "K. Kong",
+      "C. Ochs",
+      "Cécile Debarnot",
+      "M. Myllykoski",
+      "D. Blanco",
+      "Susmitha Shankar",
+      "Vivien A. C. Schoonenberg",
+      "Julia Kończak",
+      "Julia K. Varga",
+      "Ora Schueler-Furman",
+      "K. Luck",
+      "F. Butter",
+      "Jia-Xuan Chen",
+      "L. Stelzl",
+      "T. Arnesen",
+      "A. Khmelinskii"
+    ],
+    "publication_date": "2025-07-18",
+    "citation_count": 3,
+    "journal": "bioRxiv",
+    "is_preprint": true
+  },
+  {
     "doi": "https://doi.org/10.1002/cmdc.202500244",
     "title": "Proton First: Rationalizing a Proton Transfer in a Protein‐Fragment Complex",
     "authors": [
       "Helge Vatheuer",
-      "Jonas Paulus",
+      "J. Paulus",
       "Lisa Johannknecht",
       "G. Keller",
       "Rebecca Maria Ziora",
@@ -256,7 +352,7 @@
     "authors": [
       "Rodrigo F. Dillenburg",
       "L. Stelzl",
-      "E. A. Lemke",
+      "E. Lemke",
       "Martin Girard"
     ],
     "publication_date": "2025-02-01",
@@ -289,7 +385,7 @@
       "L. Stelzl"
     ],
     "publication_date": "2024-09-14",
-    "citation_count": 27,
+    "citation_count": 28,
     "journal": "Nature Communications",
     "is_preprint": false
   },
@@ -299,10 +395,10 @@
     "authors": [
       "Arya Changiarath",
       "D. Flores-Solis",
-      "J. J. Michels",
-      "Rosa Herrera Rodriguez",
+      "J. Michels",
+      "R. Herrera-Rodríguez",
       "Sonya M. Hanson",
-      "Friederike Schmid",
+      "F. Schmid",
       "M. Zweckstetter",
       "Jan Padeken",
       "L. Stelzl"
@@ -321,9 +417,9 @@
       "A. L. Halbritter",
       "L. Stelzl",
       "N. Erlenbach",
-      "Gerhard Hummer",
-      "S. T. Sigurdsson",
-      "Thomas F. Prisner"
+      "G. Hummer",
+      "S. Sigurdsson",
+      "T. Prisner"
     ],
     "publication_date": "2024-03-26",
     "citation_count": 15,
@@ -336,7 +432,7 @@
     "authors": [
       "Arya Changiarath Sivadasan",
       "L. Stelzl",
-      "Jasper J. Michels"
+      "J. Michels"
     ],
     "publication_date": "2024-02-01",
     "citation_count": 0,
@@ -348,16 +444,16 @@
     "title": "Liquid–Liquid Phase Separation of the Intrinsically Disordered Domain of the Fused in Sarcoma Protein Results in Substantial Slowing of Hydration Dynamics",
     "authors": [
       "Carola S. Krevert",
-      "Daniel Chávez",
+      "Daniel Chavez",
       "Sayantan Chatterjee",
       "L. Stelzl",
       "Sabine Pütz",
       "Steven Joop Roeters",
       "J. F. Rudzinski",
-      "N. L. Fawzi",
+      "N. Fawzi",
       "Martin Girard",
       "S. Parekh",
-      "Johannes Hunger"
+      "J. Hunger"
     ],
     "publication_date": "2023-12-06",
     "citation_count": 16,
@@ -369,8 +465,8 @@
     "title": "Driving forces behind phase separation of the carboxy-terminal domain of RNA polymerase II",
     "authors": [
       "D. Flores-Solis",
-      "Irina P Lushpinskaia",
-      "Anton A. Polyansky",
+      "I. П. Lushpinskaia",
+      "A. Polyansky",
       "Arya Changiarath",
       "M. Boehning",
       "Milan Mirković",
@@ -395,7 +491,7 @@
       "G. Hummer"
     ],
     "publication_date": "2023-09-23",
-    "citation_count": 8,
+    "citation_count": 9,
     "journal": "Journal of Chemical Theory and Computation",
     "is_preprint": false
   },
@@ -403,17 +499,17 @@
     "doi": "https://doi.org/10.15252/embj.2023114072",
     "title": "An extended Tudor domain within Vreteno interconnects Gtsf1L and Ago3 for piRNA biogenesis in Bombyx mori",
     "authors": [
-      "Alfred W. Bronkhorst",
+      "A. Bronkhorst",
       "C. Y. Lee",
       "M. Möckel",
       "S. Ruegenberg",
-      "António Miguel de Jesus Domingues",
+      "A. Domingues",
       "Shéraz Sadouki",
       "Rossana Piccinno",
       "Tetsutaro Sumiyoshi",
       "M. Siomi",
       "L. Stelzl",
-      "Katja Luck",
+      "K. Luck",
       "R. Ketting"
     ],
     "publication_date": "2023-04-03",
@@ -428,7 +524,7 @@
       "L. Stelzl",
       "Lisa M. Pietrek",
       "Xiao-Fei Ping",
-      "A. Holla",
+      "Andrea Holla",
       "M. Sikora",
       "J. Koefinger",
       "D. Dormann",
@@ -442,19 +538,6 @@
     "is_preprint": false
   },
   {
-    "doi": "https://doi.org/10.1016/j.bpj.2022.11.1928",
-    "title": "Single-chain and condensed-state behavior of hnRNPA1 from molecular simulations.",
-    "authors": [
-      "Jan Bauer",
-      "L. Stelzl",
-      "Arash Nikoubashman"
-    ],
-    "publication_date": "2023-02-01",
-    "citation_count": 3,
-    "journal": "Biophysical journal",
-    "is_preprint": false
-  },
-  {
     "doi": "https://doi.org/10.1016/j.sbi.2022.102501",
     "title": "Structural ensembles of disordered proteins from hierarchical chain growth and simulation.",
     "authors": [
@@ -463,8 +546,21 @@
       "G. Hummer"
     ],
     "publication_date": "2022-10-28",
-    "citation_count": 27,
+    "citation_count": 29,
     "journal": "Current opinion in structural biology",
+    "is_preprint": false
+  },
+  {
+    "doi": "https://doi.org/10.1063/5.0105540",
+    "title": "Single-chain and condensed-state behavior of hnRNPA1 from molecular simulations",
+    "authors": [
+      "D. Janka Bauer",
+      "Lukas S. Stelzl",
+      "Arash Nikoubashman"
+    ],
+    "publication_date": "2022-10-19",
+    "citation_count": 24,
+    "journal": "The Journal of Chemical Physics",
     "is_preprint": false
   },
   {
@@ -472,10 +568,10 @@
     "title": "Molecular determinants of dynamic protein-protein interactions in the functional cycle of the membrane protein DsbD",
     "authors": [
       "L. Stelzl",
-      "Paraskevi Kritsiligkou",
+      "P. Kritsiligkou",
       "A. R. Mehdipour",
       "A. Baldwin",
-      "S. J. Ferguson",
+      "S. Ferguson",
       "D. Mavridou",
       "M. Sansom",
       "C. Redfield"
@@ -512,7 +608,7 @@
       "Pilar Cossio"
     ],
     "publication_date": "2022-08-08",
-    "citation_count": 29,
+    "citation_count": 30,
     "journal": "The journal of physical chemistry letters",
     "is_preprint": false
   },
@@ -520,11 +616,11 @@
     "doi": "https://doi.org/10.1016/j.isci.2022.104892",
     "title": "Substrate spectrum of PPM1D in the cellular response to DNA double-strand breaks",
     "authors": [
-      "Justus F. Gräf",
+      "J. Gräf",
       "Ivan Mikicic",
       "Xiao-Fei Ping",
       "Claudia Scalera",
-      "Katharina Mayr",
+      "K. Mayr",
       "L. Stelzl",
       "Petra Beli",
       "Sebastian A. Wagner"
@@ -556,7 +652,7 @@
     "authors": [
       "L. Stelzl",
       "Lisa M. Pietrek",
-      "A. Holla",
+      "Andrea Holla",
       "J. Oroz",
       "M. Sikora",
       "J. Köfinger",
@@ -603,7 +699,7 @@
       "D. Dormann"
     ],
     "publication_date": "2021-04-30",
-    "citation_count": 186,
+    "citation_count": 187,
     "journal": "The EMBO Journal",
     "is_preprint": false
   },
@@ -617,7 +713,7 @@
       "G. Hummer"
     ],
     "publication_date": "2020-10-10",
-    "citation_count": 190,
+    "citation_count": 191,
     "journal": "Journal of Chemical Theory and Computation",
     "is_preprint": false
   },
@@ -630,7 +726,7 @@
       "E. Saridakis",
       "Diego Gonzalez",
       "A. Baldwin",
-      "S. J. Ferguson",
+      "S. Ferguson",
       "M. Sansom",
       "C. Redfield"
     ],
@@ -640,12 +736,30 @@
     "is_preprint": false
   },
   {
+    "doi": "https://doi.org/10.7554/elife.54661.sa2",
+    "title": "Author response: Local frustration determines loop opening during the catalytic cycle of an oxidoreductase",
+    "authors": [
+      "L. Stelzl",
+      "D. Mavridou",
+      "E. Saridakis",
+      "Diego Gonzalez",
+      "A. Baldwin",
+      "S. Ferguson",
+      "M. Sansom",
+      "C. Redfield"
+    ],
+    "publication_date": "2020-06-17",
+    "citation_count": 0,
+    "journal": "eLife",
+    "is_preprint": false
+  },
+  {
     "doi": "https://doi.org/10.1002/anie.202009800",
     "title": "Compaction of RNA Duplexes in the Cell",
     "authors": [
       "Alberto Collauto",
       "Sören von Bülow",
-      "D. Gophane",
+      "D. B. Gophane",
       "S. Saha",
       "L. Stelzl",
       "G. Hummer",
@@ -666,7 +780,7 @@
       "Gerhard Hummer"
     ],
     "publication_date": "2019-12-06",
-    "citation_count": 75,
+    "citation_count": 76,
     "journal": "Journal of Chemical Theory\nand Computation",
     "is_preprint": false
   },
@@ -678,7 +792,7 @@
       "N. Erlenbach",
       "L. Stelzl",
       "Grace Thierolf",
-      "Nilesh R Kamble",
+      "Nilesh R. Kamble",
       "S. Sigurdsson",
       "T. Prisner",
       "G. Hummer"
@@ -700,7 +814,7 @@
       "G. Hummer"
     ],
     "publication_date": "2018-12-18",
-    "citation_count": 99,
+    "citation_count": 101,
     "journal": "Journal of Chemical Theory and Computation",
     "is_preprint": false
   },
@@ -776,10 +890,10 @@
     "doi": "https://doi.org/10.1002/anie.201803682",
     "title": "Dynamics of Nucleic Acids at Room Temperature Revealed by Pulsed EPR Spectroscopy.",
     "authors": [
-      "Markus Gränz",
+      "M. Gränz",
       "N. Erlenbach",
       "Philipp E. Spindler",
-      "D. Gophane",
+      "D. B. Gophane",
       "L. Stelzl",
       "S. Sigurdsson",
       "T. Prisner"
@@ -787,6 +901,36 @@
     "publication_date": "2018-08-13",
     "citation_count": 20,
     "journal": "Angewandte Chemie",
+    "is_preprint": false
+  },
+  {
+    "doi": "https://doi.org/10.2210/pdb5nhi/pdb",
+    "title": "Crystal structure of the Escherichia coli N-terminal domain of DsbD (nDsbD) without the cap-loop region",
+    "authors": [
+      "E. Saridakis",
+      "L. Stelzl",
+      "D. Mavridou",
+      "C. Redfield"
+    ],
+    "publication_date": "2018-02-28",
+    "citation_count": 0,
+    "journal": "",
+    "is_preprint": false
+  },
+  {
+    "doi": "https://doi.org/10.1016/j.bpj.2017.11.2974",
+    "title": "Structure and Dynamics of the CheY Response Regulators from Rhodobacter sphaeroides",
+    "authors": [
+      "Lorena Varela",
+      "Matthew D. Smith",
+      "L. Stelzl",
+      "C. H. Bell",
+      "J. Armitage",
+      "C. Redfield"
+    ],
+    "publication_date": "2018-02-01",
+    "citation_count": 0,
+    "journal": "Biophysical Journal",
     "is_preprint": false
   },
   {
@@ -814,7 +958,7 @@
       "G. Hummer"
     ],
     "publication_date": "2017-08-17",
-    "citation_count": 37,
+    "citation_count": 38,
     "journal": "Journal of the American Chemical Society",
     "is_preprint": false
   },
@@ -826,7 +970,7 @@
       "G. Hummer"
     ],
     "publication_date": "2017-07-21",
-    "citation_count": 75,
+    "citation_count": 76,
     "journal": "Journal of chemical theory and computation",
     "is_preprint": false
   },
@@ -835,9 +979,9 @@
     "title": "Structural basis for specificity and promiscuity in a carrier protein/enzyme system from the sulfur cycle",
     "authors": [
       "D. B. Grabarczyk",
-      "P. Chappell",
+      "Paul E. Chappell",
       "S. Johnson",
-      "Lukas S. Stelzl",
+      "L. Stelzl",
       "S. Lea",
       "B. Berks"
     ],
@@ -847,29 +991,42 @@
     "is_preprint": false
   },
   {
-    "doi": "https://doi.org/10.1186/s40886-015-0002-5",
-    "title": "Hand hygiene behavior in a tertiary university hospital: differences between surgical and nonsurgical departments",
+    "doi": "https://doi.org/10.2210/pdb4uwq/pdb",
+    "title": "Crystal structure of the disulfide-linked complex of the thiosulfodyrolase SoxB with the carrier-protein SoxYZ from Thermus thermophilus",
     "authors": [
-      "S. G.",
-      "R. Krause",
-      "B. Kober",
-      "V. K",
-      "R. Zierler",
-      "G. Brunner",
-      "T. Augustin",
+      "D. B. Grabarczyk",
+      "Paul E. Chappell",
+      "S. Johnson",
       "L. Stelzl",
-      "L. Kamolz"
+      "S. Lea",
+      "B. Berks"
     ],
-    "publication_date": "2015-08-10",
-    "citation_count": 6,
-    "journal": "Safety in Health",
+    "publication_date": "2015-12-09",
+    "citation_count": 0,
+    "journal": "",
+    "is_preprint": false
+  },
+  {
+    "doi": "https://doi.org/10.1016/j.bpj.2014.11.1017",
+    "title": "Studying the Conformational Equilibrium of the N-Terminal Domain of Dsbd by NMR and Computer Simulation",
+    "authors": [
+      "L. Stelzl",
+      "D. Mavridou",
+      "S. Ferguson",
+      "A. Baldwin",
+      "M. Sansom",
+      "C. Redfield"
+    ],
+    "publication_date": "2015-01-27",
+    "citation_count": 0,
+    "journal": "Biophysical Journal",
     "is_preprint": false
   },
   {
     "doi": "https://doi.org/10.1016/j.jmb.2013.10.024",
     "title": "Flexible Gates Generate Occluded Intermediates in the Transport Cycle of LacY",
     "authors": [
-      "Lukas S. Stelzl",
+      "L. Stelzl",
       "P. Fowler",
       "M. Sansom",
       "O. Beckstein"
@@ -884,8 +1041,8 @@
     "title": "1H, 13C and 15N resonance assignments for the oxidized and reduced states of the N-terminal domain of DsbD from Escherichia coli",
     "authors": [
       "D. Mavridou",
-      "Lukas S. Stelzl",
-      "S. J. Ferguson",
+      "L. Stelzl",
+      "S. Ferguson",
       "C. Redfield"
     ],
     "publication_date": "2011-11-30",
