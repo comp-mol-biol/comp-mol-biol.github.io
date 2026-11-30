@@ -51,7 +51,7 @@
       "Susan E. Mango"
     ],
     "publication_date": "2026-10-01",
-    "citation_count": 0,
+    "citation_count": 1,
     "journal": "Molecular cell",
     "is_preprint": false
   },
@@ -225,7 +225,7 @@
     "doi": "https://doi.org/10.64898/2025.12.19.695459",
     "title": "Proteolytic Control of an Auto-inhibitory Intrinsically Disordered Region Governs Small RNA Selectivity in Argonaute Proteins",
     "authors": [
-      "Ida Isolehto",
+      "Ida J. Isolehto",
       "Lizaveta Pshanichnaya",
       "D. J. Páez-Moscoso",
       "Maximilian Mager",
@@ -269,35 +269,40 @@
       "T. Clausen"
     ],
     "publication_date": "2025-08-01",
-    "citation_count": 17,
+    "citation_count": 18,
     "journal": "Cell",
     "is_preprint": false
   },
   {
-    "doi": "https://doi.org/10.1101/2025.07.15.664932",
+    "doi": "https://doi.org/10.1038/s41467-026-79519-0",
     "title": "Bidirectional control of a metabolic transition by the GID ubiquitin ligase",
     "authors": [
       "K. Kong",
-      "C. Ochs",
       "Cécile Debarnot",
+      "C. Ochs",
       "M. Myllykoski",
       "D. Blanco",
+      "Christian Renz",
       "Susmitha Shankar",
       "Vivien A. C. Schoonenberg",
-      "Julia Kończak",
+      "Calista Chi In Lam",
+      "Yuan Xiao",
+      "Xian-Jing Han",
+      "Julia Kończak-Staszewska",
       "Julia K. Varga",
       "Ora Schueler-Furman",
       "K. Luck",
       "F. Butter",
       "Jia-Xuan Chen",
+      "H. Ulrich",
       "L. Stelzl",
       "T. Arnesen",
       "A. Khmelinskii"
     ],
     "publication_date": "2025-07-18",
     "citation_count": 3,
-    "journal": "bioRxiv",
-    "is_preprint": true
+    "journal": "Nature Communications",
+    "is_preprint": false
   },
   {
     "doi": "https://doi.org/10.1002/cmdc.202500244",
@@ -456,7 +461,7 @@
       "J. Hunger"
     ],
     "publication_date": "2023-12-06",
-    "citation_count": 16,
+    "citation_count": 17,
     "journal": "The Journal of Physical Chemistry Letters",
     "is_preprint": false
   },
@@ -731,7 +736,7 @@
       "C. Redfield"
     ],
     "publication_date": "2020-06-22",
-    "citation_count": 13,
+    "citation_count": 14,
     "journal": "eLife",
     "is_preprint": false
   },
@@ -780,7 +785,7 @@
       "Gerhard Hummer"
     ],
     "publication_date": "2019-12-06",
-    "citation_count": 76,
+    "citation_count": 78,
     "journal": "Journal of Chemical Theory\nand Computation",
     "is_preprint": false
   },
