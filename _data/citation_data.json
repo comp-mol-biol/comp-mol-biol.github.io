@@ -329,7 +329,7 @@
       "L. Stelzl"
     ],
     "publication_date": "2025-03-07",
-    "citation_count": 20,
+    "citation_count": 21,
     "journal": "Current opinion in structural biology",
     "is_preprint": false
   },
@@ -390,7 +390,7 @@
       "L. Stelzl"
     ],
     "publication_date": "2024-09-14",
-    "citation_count": 28,
+    "citation_count": 27,
     "journal": "Nature Communications",
     "is_preprint": false
   },
@@ -496,7 +496,7 @@
       "G. Hummer"
     ],
     "publication_date": "2023-09-23",
-    "citation_count": 9,
+    "citation_count": 10,
     "journal": "Journal of Chemical Theory and Computation",
     "is_preprint": false
   },
@@ -543,6 +543,19 @@
     "is_preprint": false
   },
   {
+    "doi": "https://doi.org/10.1016/j.bpj.2022.11.1928",
+    "title": "Single-chain and condensed-state behavior of hnRNPA1 from molecular simulations.",
+    "authors": [
+      "Janka Bauer",
+      "L. Stelzl",
+      "Arash Nikoubashman"
+    ],
+    "publication_date": "2023-02-01",
+    "citation_count": 24,
+    "journal": "Biophysical journal",
+    "is_preprint": false
+  },
+  {
     "doi": "https://doi.org/10.1016/j.sbi.2022.102501",
     "title": "Structural ensembles of disordered proteins from hierarchical chain growth and simulation.",
     "authors": [
@@ -553,19 +566,6 @@
     "publication_date": "2022-10-28",
     "citation_count": 30,
     "journal": "Current opinion in structural biology",
-    "is_preprint": false
-  },
-  {
-    "doi": "https://doi.org/10.1063/5.0105540",
-    "title": "Single-chain and condensed-state behavior of hnRNPA1 from molecular simulations",
-    "authors": [
-      "D. Janka Bauer",
-      "Lukas S. Stelzl",
-      "Arash Nikoubashman"
-    ],
-    "publication_date": "2022-10-19",
-    "citation_count": 24,
-    "journal": "The Journal of Chemical Physics",
     "is_preprint": false
   },
   {
@@ -704,7 +704,7 @@
       "D. Dormann"
     ],
     "publication_date": "2021-04-30",
-    "citation_count": 190,
+    "citation_count": 191,
     "journal": "The EMBO Journal",
     "is_preprint": false
   },
@@ -785,7 +785,7 @@
       "Gerhard Hummer"
     ],
     "publication_date": "2019-12-06",
-    "citation_count": 79,
+    "citation_count": 80,
     "journal": "Journal of Chemical Theory\nand Computation",
     "is_preprint": false
   },
@@ -806,6 +806,24 @@
     "citation_count": 28,
     "journal": "Nucleic Acids Research",
     "is_preprint": false
+  },
+  {
+    "doi": "https://doi.org/10.1101/686949",
+    "title": "Local frustration determines loop opening in protein-protein association",
+    "authors": [
+      "L. Stelzl",
+      "D. Mavridou",
+      "E. Saridakis",
+      "Diego Gonzalez",
+      "A. Baldwin",
+      "S. Ferguson",
+      "M. Sansom",
+      "C. Redfield"
+    ],
+    "publication_date": "2019-06-30",
+    "citation_count": 0,
+    "journal": "bioRxiv",
+    "is_preprint": true
   },
   {
     "doi": "https://doi.org/10.1021/acs.jctc.8b01231",
@@ -948,7 +966,7 @@
       "G. Hummer"
     ],
     "publication_date": "2017-11-09",
-    "citation_count": 67,
+    "citation_count": 66,
     "journal": "Journal of chemical theory and computation",
     "is_preprint": false
   },
@@ -963,7 +981,7 @@
       "G. Hummer"
     ],
     "publication_date": "2017-08-17",
-    "citation_count": 39,
+    "citation_count": 40,
     "journal": "Journal of the American Chemical Society",
     "is_preprint": false
   },
